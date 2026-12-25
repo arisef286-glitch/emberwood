@@ -1,0 +1,16 @@
+# Dependencies (the game itself has none)
+node_modules/
+
+# Logs & temporary files
+*.log
+npm-debug.log*
+crop_tmp.png
+debug_*.png
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors / OS
+.vscode/
+.idea/
+*.swp
